@@ -17,7 +17,7 @@ Co-author of six peer-reviewed publications, one as first author:
 - [The Use of Explainable Machine Learning for the Prediction of the Quality of Bulk-Tank Milk in Sheep and Goat Farms](https://www.mdpi.com/2304-8158/13/24/4015) — *Foods*, 2024
 
 ## 🛠️ Tools
-Python (pandas, NumPy, SciPy, scikit-learn, TensorFlow/Keras) · SQL · R · Spark · Azure · Databricks · Git
+Python (Pandas, NumPy, SciPy, scikit-learn, TensorFlow/Keras) · SQL · R · Spark · Azure · AWS · Databricks · Git
 
 ## 🌱 Currently exploring
 LLM applications, RAG, agents and LLM evaluation
